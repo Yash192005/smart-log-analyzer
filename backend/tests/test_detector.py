@@ -82,7 +82,7 @@ def test_request_burst_detected(client):
     for i in range(15):
         logs.append({
             "timestamp": (burst_time + timedelta(seconds=i)).isoformat(),
-            "event_type": "HTTP_REQUEST",
+            "event_type": "HTTP_REQUEST_BURST",
             "severity": "INFO",
             "source": "api-gateway",
             "message": f"POST /api/v1/data burst payload #{i}"
