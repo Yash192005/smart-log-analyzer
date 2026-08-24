@@ -1,0 +1,23 @@
+timestamp,source,event_type,severity,message
+2026-08-24T12:00:00Z,nginx-proxy,HTTP_REQUEST,INFO,GET /index.html 200 OK 12ms
+2026-08-24T12:01:00Z,nginx-proxy,HTTP_REQUEST,INFO,GET /api/v1/health 200 OK 5ms
+2026-08-24T12:02:00Z,web-server,USER_LOGIN,INFO,User 'johndoe' logged in successfully
+2026-08-24T12:03:00Z,cache-service,CACHE_MISS,WARN,Redis cache miss for key user_session_4021
+2026-08-24T12:04:00Z,disk-monitor,STORAGE_WARN,WARN,Disk usage on /dev/sda1 reached 84%
+2026-08-24T12:05:00Z,auth-service,AUTH_FAILURE,ERROR,Authentication failed for user 'admin' from IP 192.168.1.50
+2026-08-24T12:05:02Z,auth-service,AUTH_FAILURE,ERROR,Authentication failed for user 'admin' from IP 192.168.1.50
+2026-08-24T12:05:04Z,auth-service,AUTH_FAILURE,ERROR,Authentication failed for user 'admin' from IP 192.168.1.50
+2026-08-24T12:05:06Z,auth-service,AUTH_FAILURE,ERROR,Authentication failed for user 'admin' from IP 192.168.1.50
+2026-08-24T12:05:08Z,auth-service,AUTH_FAILURE,ERROR,Authentication failed for user 'admin' from IP 192.168.1.50
+2026-08-24T12:05:10Z,auth-service,AUTH_FAILURE,ERROR,Authentication failed for user 'admin' from IP 192.168.1.50
+2026-08-24T12:10:00Z,order-processor,DB_TIMEOUT,CRITICAL,Connection pool exhausted (50/50); query execution timed out after 30000ms
+2026-08-24T12:10:01Z,order-processor,DB_TIMEOUT,CRITICAL,Connection pool exhausted (50/50); query execution timed out after 30000ms
+2026-08-24T12:10:02Z,order-processor,DB_TIMEOUT,CRITICAL,Connection pool exhausted (50/50); query execution timed out after 30000ms
+2026-08-24T12:10:03Z,order-processor,DB_TIMEOUT,CRITICAL,Connection pool exhausted (50/50); query execution timed out after 30000ms
+2026-08-24T12:10:04Z,order-processor,DB_TIMEOUT,CRITICAL,Connection pool exhausted (50/50); query execution timed out after 30000ms
+2026-08-24T12:15:00Z,payment-service,HTTP_500,ERROR,Internal server error during credit card authorization gateway call
+2026-08-24T12:15:01Z,payment-service,HTTP_500,ERROR,Internal server error during credit card authorization gateway call
+2026-08-24T12:20:00Z,infra-agent,KERNEL_PANIC_WARN,WARN,Unusual kernel memory allocation offset detected in node pool k8s-node-04
+2026-08-24T12:25:00Z,hardware-monitor,HARDWARE_INTERRUPT,CRITICAL,Non-maskable interrupt (NMI) received on CPU core 3
+,worker-queue,BACKGROUND_JOB,INFO,Processed batch queue item #801 without explicit timestamp header
+,payment-gateway,,ERROR,Payment socket payload string unparseable
